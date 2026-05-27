@@ -1,0 +1,22 @@
+.completed { text-decoration: line-through; color: #6c757d;}
+    .task-item { transition: background-color 0.3s; }
+    .task-item:hover { background-color: #f8f9fa; }
+    .due-date { font-size: 0.8em; color: #6c757d; }
+    .overdue { color: #dc3545; }
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+#taskList li {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+#taskList li span {
+    margin-right: auto;
+}
+
